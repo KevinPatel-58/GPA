@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captcha Verification</title>
+    <link rel="stylesheet" href="style1.css"> <!-- Style for captcha page -->
+</head>
+<body>
+    <!-- Captcha Container -->
+    <div class="captcha-container" id="captcha-container">
+        <h2>Verify Yourself</h2>
+        <p id="captcha-code"></p>
+        <input type="text" id="captcha-input" placeholder="Enter Captcha Code">
+        <div class="captcha-actions">
+            <button id="refresh-captcha">Refresh</button>
+            <button id="submit-captcha">Verify</button>
+        </div>
+        <p id="error-message"></p>
+    </div>
+
+    <!-- Here we will inject c1.html content after captcha verification -->
+    <div id="content-container"></div>
+
+    <script src="script1.js"></script> <!-- Script for captcha page -->
+</body>
+</html>
